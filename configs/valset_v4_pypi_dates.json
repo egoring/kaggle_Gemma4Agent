@@ -1,0 +1,1397 @@
+{
+ "flask": {
+  "license": "BSD-3-Clause",
+  "releases": {
+   "0.1": {
+    "py3_wheel": null,
+    "upload": "2010-04-16T14:29:37.458396Z"
+   },
+   "0.10": {
+    "py3_wheel": null,
+    "upload": "2013-06-13T08:35:51.483512Z"
+   },
+   "0.10.1": {
+    "py3_wheel": null,
+    "upload": "2013-06-14T08:54:19.252169Z"
+   },
+   "0.11": {
+    "py3_wheel": null,
+    "upload": "2016-05-29T09:02:29.470315Z"
+   },
+   "0.11.1": {
+    "py3_wheel": null,
+    "upload": "2016-06-07T16:25:04.430636Z"
+   },
+   "0.12": {
+    "py3_wheel": null,
+    "upload": "2016-12-21T20:22:12.557092Z"
+   },
+   "0.12.1": {
+    "py3_wheel": null,
+    "upload": "2017-03-31T16:43:38.937461Z"
+   },
+   "0.12.2": {
+    "py3_wheel": null,
+    "upload": "2017-05-16T06:39:34.794990Z"
+   },
+   "0.12.3": {
+    "py3_wheel": null,
+    "upload": "2018-04-26T20:12:32.459965Z"
+   },
+   "0.12.4": {
+    "py3_wheel": null,
+    "upload": "2018-04-30T01:24:56.768063Z"
+   },
+   "0.12.5": {
+    "py3_wheel": null,
+    "upload": "2020-02-10T19:31:26.873584Z"
+   },
+   "0.2": {
+    "py3_wheel": null,
+    "upload": "2010-05-12T01:31:26.850453Z"
+   },
+   "0.3": {
+    "py3_wheel": null,
+    "upload": "2010-05-28T01:24:37.182936Z"
+   },
+   "0.3.1": {
+    "py3_wheel": null,
+    "upload": "2010-05-28T21:23:15.767688Z"
+   },
+   "0.4": {
+    "py3_wheel": null,
+    "upload": "2010-06-18T17:14:06.911868Z"
+   },
+   "0.5": {
+    "py3_wheel": null,
+    "upload": "2010-07-06T16:28:02.414425Z"
+   },
+   "0.5.1": {
+    "py3_wheel": null,
+    "upload": "2010-07-06T19:25:37.546865Z"
+   },
+   "0.5.2": {
+    "py3_wheel": null,
+    "upload": "2010-07-15T20:02:56.267146Z"
+   },
+   "0.6": {
+    "py3_wheel": null,
+    "upload": "2010-07-27T14:39:13.285427Z"
+   },
+   "0.6.1": {
+    "py3_wheel": null,
+    "upload": "2010-12-31T15:23:05.868761Z"
+   },
+   "0.7": {
+    "py3_wheel": null,
+    "upload": "2011-06-28T16:06:18.291844Z"
+   },
+   "0.7.1": {
+    "py3_wheel": null,
+    "upload": "2011-06-29T18:37:29.978951Z"
+   },
+   "0.7.2": {
+    "py3_wheel": null,
+    "upload": "2011-07-06T10:19:39.762212Z"
+   },
+   "0.8": {
+    "py3_wheel": null,
+    "upload": "2011-09-29T23:34:21.197086Z"
+   },
+   "0.8.1": {
+    "py3_wheel": null,
+    "upload": "2012-07-01T13:08:59.206109Z"
+   },
+   "0.9": {
+    "py3_wheel": null,
+    "upload": "2012-07-01T13:12:50.941321Z"
+   },
+   "1.0": {
+    "py3_wheel": null,
+    "upload": "2018-04-26T20:12:52.254298Z"
+   },
+   "1.0.1": {
+    "py3_wheel": null,
+    "upload": "2018-04-30T02:09:48.725075Z"
+   },
+   "1.0.2": {
+    "py3_wheel": null,
+    "upload": "2018-05-02T14:26:26.228390Z"
+   },
+   "1.0.3": {
+    "py3_wheel": null,
+    "upload": "2019-05-17T17:59:03.245856Z"
+   },
+   "1.0.4": {
+    "py3_wheel": null,
+    "upload": "2019-07-04T22:58:23.261646Z"
+   },
+   "1.1.0": {
+    "py3_wheel": null,
+    "upload": "2019-07-04T23:19:19.719994Z"
+   },
+   "1.1.1": {
+    "py3_wheel": null,
+    "upload": "2019-07-08T18:00:28.597456Z"
+   },
+   "1.1.2": {
+    "py3_wheel": null,
+    "upload": "2020-04-03T17:17:53.739219Z"
+   },
+   "1.1.3": {
+    "py3_wheel": null,
+    "upload": "2021-05-13T23:26:08.710780Z"
+   },
+   "1.1.4": {
+    "py3_wheel": null,
+    "upload": "2021-05-14T01:45:55.061151Z"
+   },
+   "2.0.0": {
+    "py3_wheel": {
+     "filename": "Flask-2.0.0-py3-none-any.whl",
+     "sha256": "1833a4b36ace08dfa1510d86f1bb6fc595d990ec1b838e03ac8dd80ac0705954",
+     "url": "https://files.pythonhosted.org/packages/bf/73/9180d22a40da68382e9cb6edb66a74bf09cb72ac825c130dce9c5a44198d/Flask-2.0.0-py3-none-any.whl"
+    },
+    "upload": "2021-05-11T21:46:04.397919Z"
+   },
+   "2.0.0rc1": {
+    "py3_wheel": {
+     "filename": "Flask-2.0.0rc1-py3-none-any.whl",
+     "sha256": "ac8a1e93614ec8d4143b54587692b0bac6d094c543add0d026b5443139781378",
+     "url": "https://files.pythonhosted.org/packages/a8/04/67073caa5397b39e5b19f00e8d8cdd2c4a9b5b83ed4329a812d82227039a/Flask-2.0.0rc1-py3-none-any.whl"
+    },
+    "upload": "2021-04-16T15:54:18.348273Z"
+   },
+   "2.0.0rc2": {
+    "py3_wheel": {
+     "filename": "Flask-2.0.0rc2-py3-none-any.whl",
+     "sha256": "58dab1652d12e432973284d3be02d5820fdf88850b59f36524650be07a1cde2c",
+     "url": "https://files.pythonhosted.org/packages/5b/e2/c71f0ed2f1b4a29cc7700173ebd2b72faa2101826b4ebf7d830549142297/Flask-2.0.0rc2-py3-none-any.whl"
+    },
+    "upload": "2021-05-03T14:14:54.562105Z"
+   },
+   "2.0.1": {
+    "py3_wheel": {
+     "filename": "Flask-2.0.1-py3-none-any.whl",
+     "sha256": "a6209ca15eb63fc9385f38e452704113d679511d9574d09b2cf9183ae7d20dc9",
+     "url": "https://files.pythonhosted.org/packages/54/4f/1b294c1a4ab7b2ad5ca5fc4a9a65a22ef1ac48be126289d97668852d4ab3/Flask-2.0.1-py3-none-any.whl"
+    },
+    "upload": "2021-05-21T15:53:08.128824Z"
+   },
+   "2.0.2": {
+    "py3_wheel": {
+     "filename": "Flask-2.0.2-py3-none-any.whl",
+     "sha256": "cb90f62f1d8e4dc4621f52106613488b5ba826b2e1e10a33eac92f723093ab6a",
+     "url": "https://files.pythonhosted.org/packages/8f/b6/b4fdcb6d01ee20f9cfe81dcf9d3cd6c2f874b996f186f1c0b898c4a59c04/Flask-2.0.2-py3-none-any.whl"
+    },
+    "upload": "2021-10-04T14:34:52.916386Z"
+   },
+   "2.0.3": {
+    "py3_wheel": {
+     "filename": "Flask-2.0.3-py3-none-any.whl",
+     "sha256": "59da8a3170004800a2837844bfa84d49b022550616070f7cb1a659682b2e7c9f",
+     "url": "https://files.pythonhosted.org/packages/cd/77/59df23681f4fd19b7cbbb5e92484d46ad587554f5d490f33ef907e456132/Flask-2.0.3-py3-none-any.whl"
+    },
+    "upload": "2022-02-14T20:01:06.923079Z"
+   },
+   "2.1.0": {
+    "py3_wheel": {
+     "filename": "Flask-2.1.0-py3-none-any.whl",
+     "sha256": "e4c69910f6a096cc57e4ee45b7ba9afafdcad4cc571db6eb97d5bd01b95422ea",
+     "url": "https://files.pythonhosted.org/packages/ef/31/3ca16c38b92da4850301e426105ba2b747c480d7fe2715ff703360d3880f/Flask-2.1.0-py3-none-any.whl"
+    },
+    "upload": "2022-03-28T19:15:12.784348Z"
+   },
+   "2.1.1": {
+    "py3_wheel": {
+     "filename": "Flask-2.1.1-py3-none-any.whl",
+     "sha256": "8a4cf32d904cf5621db9f0c9fbcd7efabf3003f22a04e4d0ce790c7137ec5264",
+     "url": "https://files.pythonhosted.org/packages/60/47/3b160a97474858486c6b6259d4cf6c0eb30e86b72014e0fe8c8ea7a22937/Flask-2.1.1-py3-none-any.whl"
+    },
+    "upload": "2022-03-30T21:38:30.055541Z"
+   },
+   "2.1.2": {
+    "py3_wheel": {
+     "filename": "Flask-2.1.2-py3-none-any.whl",
+     "sha256": "fad5b446feb0d6db6aec0c3184d16a8c1f6c3e464b511649c8918a9be100b4fe",
+     "url": "https://files.pythonhosted.org/packages/ba/76/e9580e494eaf6f09710b0f3b9000c9c0363e44af5390be32bb0394165853/Flask-2.1.2-py3-none-any.whl"
+    },
+    "upload": "2022-04-28T17:47:38.409651Z"
+   },
+   "2.1.3": {
+    "py3_wheel": {
+     "filename": "Flask-2.1.3-py3-none-any.whl",
+     "sha256": "9013281a7402ad527f8fd56375164f3aa021ecfaff89bfe3825346c24f87e04c",
+     "url": "https://files.pythonhosted.org/packages/af/6a/00d144ac1626fbb44c4ff36519712e258128985a5d0ae43344778ae5cbb9/Flask-2.1.3-py3-none-any.whl"
+    },
+    "upload": "2022-07-13T20:55:57.512393Z"
+   },
+   "2.2.0": {
+    "py3_wheel": {
+     "filename": "Flask-2.2.0-py3-none-any.whl",
+     "sha256": "10dc2bae7a9b6ab59111d6dbece2e08fb0015d2e88d296c40323cc0c7aac2c2e",
+     "url": "https://files.pythonhosted.org/packages/7b/97/3b7716320e560f937e356773a4ec7846c2617b78f6b7d1334cd1725ba834/Flask-2.2.0-py3-none-any.whl"
+    },
+    "upload": "2022-08-02T00:14:07.998878Z"
+   },
+   "2.2.1": {
+    "py3_wheel": {
+     "filename": "Flask-2.2.1-py3-none-any.whl",
+     "sha256": "3c604c48c3d5b4c63e72134044c0b4fe90ff01ef65280b9fe2d38c8860d99fe5",
+     "url": "https://files.pythonhosted.org/packages/3c/96/6c896f80f466b7f5e2cfd6d632fe5b0464dcb412757c595a663e59589a93/Flask-2.2.1-py3-none-any.whl"
+    },
+    "upload": "2022-08-03T23:52:22.699213Z"
+   },
+   "2.2.2": {
+    "py3_wheel": {
+     "filename": "Flask-2.2.2-py3-none-any.whl",
+     "sha256": "b9c46cc36662a7949f34b52d8ec7bb59c0d74ba08ba6cb9ce9adc1d8676d9526",
+     "url": "https://files.pythonhosted.org/packages/0f/43/15f4f9ab225b0b25352412e8daa3d0e3d135fcf5e127070c74c3632c8b4c/Flask-2.2.2-py3-none-any.whl"
+    },
+    "upload": "2022-08-08T23:26:30.228750Z"
+   },
+   "2.2.3": {
+    "py3_wheel": {
+     "filename": "Flask-2.2.3-py3-none-any.whl",
+     "sha256": "c0bec9477df1cb867e5a67c9e1ab758de9cb4a3e52dd70681f59fa40a62b3f2d",
+     "url": "https://files.pythonhosted.org/packages/95/9c/a3542594ce4973786236a1b7b702b8ca81dbf40ea270f0f96284f0c27348/Flask-2.2.3-py3-none-any.whl"
+    },
+    "upload": "2023-02-15T22:43:55.501110Z"
+   },
+   "2.2.4": {
+    "py3_wheel": {
+     "filename": "Flask-2.2.4-py3-none-any.whl",
+     "sha256": "13f6329ddbfff11340939cd11919daf150a01358ded4b7e81c03c055dfecb559",
+     "url": "https://files.pythonhosted.org/packages/cf/e6/cfd7227e18fc44a56594a7b7df21b7ac63954ea652987e6da7707aba6064/Flask-2.2.4-py3-none-any.whl"
+    },
+    "upload": "2023-04-25T17:52:11.659458Z"
+   },
+   "2.2.5": {
+    "py3_wheel": {
+     "filename": "Flask-2.2.5-py3-none-any.whl",
+     "sha256": "58107ed83443e86067e41eff4631b058178191a355886f8e479e347fa1285fdf",
+     "url": "https://files.pythonhosted.org/packages/9f/1a/8b6d48162861009d1e017a9740431c78d860809773b66cac220a11aa3310/Flask-2.2.5-py3-none-any.whl"
+    },
+    "upload": "2023-05-02T14:42:34.858087Z"
+   },
+   "2.3.0": {
+    "py3_wheel": {
+     "filename": "Flask-2.3.0-py3-none-any.whl",
+     "sha256": "99a4889167c86fe57c4036825ebc77dc5dc3241bf0d80ea80ca941587d0d6a52",
+     "url": "https://files.pythonhosted.org/packages/24/dd/45df0b0b93f449cb217486136071294595b2d6f8840eaf38704773093a37/Flask-2.3.0-py3-none-any.whl"
+    },
+    "upload": "2023-04-25T18:41:55.795394Z"
+   },
+   "2.3.1": {
+    "py3_wheel": {
+     "filename": "Flask-2.3.1-py3-none-any.whl",
+     "sha256": "8ba2a854608fdd603b67dccd4514a46450132227fb9df40127a8d0c1de8769ec",
+     "url": "https://files.pythonhosted.org/packages/9f/27/fc83394961f97e74c860d05f9bc848af00259b8c84ca021ab31250b9915e/Flask-2.3.1-py3-none-any.whl"
+    },
+    "upload": "2023-04-25T21:20:30.610853Z"
+   },
+   "2.3.2": {
+    "py3_wheel": {
+     "filename": "Flask-2.3.2-py3-none-any.whl",
+     "sha256": "77fd4e1249d8c9923de34907236b747ced06e5467ecac1a7bb7115ae0e9670b0",
+     "url": "https://files.pythonhosted.org/packages/fa/1a/f191d32818e5cd985bdd3f47a6e4f525e2db1ce5e8150045ca0c31813686/Flask-2.3.2-py3-none-any.whl"
+    },
+    "upload": "2023-05-01T15:42:08.893644Z"
+   },
+   "2.3.3": {
+    "py3_wheel": {
+     "filename": "flask-2.3.3-py3-none-any.whl",
+     "sha256": "f69fcd559dc907ed196ab9df0e48471709175e696d6e698dd4dbe940f96ce66b",
+     "url": "https://files.pythonhosted.org/packages/fd/56/26f0be8adc2b4257df20c1c4260ddd0aa396cf8e75d90ab2f7ff99bc34f9/flask-2.3.3-py3-none-any.whl"
+    },
+    "upload": "2023-08-21T19:52:33.115955Z"
+   },
+   "3.0.0": {
+    "py3_wheel": {
+     "filename": "flask-3.0.0-py3-none-any.whl",
+     "sha256": "21128f47e4e3b9d597a3e8521a329bf56909b690fcc3fa3e477725aa81367638",
+     "url": "https://files.pythonhosted.org/packages/36/42/015c23096649b908c809c69388a805a571a3bea44362fe87e33fc3afa01f/flask-3.0.0-py3-none-any.whl"
+    },
+    "upload": "2023-09-30T14:36:10.961495Z"
+   },
+   "3.0.1": {
+    "py3_wheel": {
+     "filename": "flask-3.0.1-py3-none-any.whl",
+     "sha256": "ca631a507f6dfe6c278ae20112cea3ff54ff2216390bf8880f6b035a5354af13",
+     "url": "https://files.pythonhosted.org/packages/bd/0e/63738e88e981ae57c23bad6c499898314a1110a4141f77d7bd929b552fb4/flask-3.0.1-py3-none-any.whl"
+    },
+    "upload": "2024-01-18T20:02:43.898152Z"
+   },
+   "3.0.2": {
+    "py3_wheel": {
+     "filename": "flask-3.0.2-py3-none-any.whl",
+     "sha256": "3232e0e9c850d781933cf0207523d1ece087eb8d87b23777ae38456e2fbe7c6e",
+     "url": "https://files.pythonhosted.org/packages/93/a6/aa98bfe0eb9b8b15d36cdfd03c8ca86a03968a87f27ce224fb4f766acb23/flask-3.0.2-py3-none-any.whl"
+    },
+    "upload": "2024-02-03T21:11:42.661757Z"
+   },
+   "3.0.3": {
+    "py3_wheel": {
+     "filename": "flask-3.0.3-py3-none-any.whl",
+     "sha256": "34e815dfaa43340d1d15a5c3a02b8476004037eb4840b34910c6e21679d288f3",
+     "url": "https://files.pythonhosted.org/packages/61/80/ffe1da13ad9300f87c93af113edd0638c75138c42a0994becfacac078c06/flask-3.0.3-py3-none-any.whl"
+    },
+    "upload": "2024-04-07T19:26:08.569305Z"
+   },
+   "3.1.0": {
+    "py3_wheel": {
+     "filename": "flask-3.1.0-py3-none-any.whl",
+     "sha256": "d667207822eb83f1c4b50949b1623c8fc8d51f2341d65f72e1a1815397551136",
+     "url": "https://files.pythonhosted.org/packages/af/47/93213ee66ef8fae3b93b3e29206f6b251e65c97bd91d8e1c5596ef15af0a/flask-3.1.0-py3-none-any.whl"
+    },
+    "upload": "2024-11-13T18:24:36.135982Z"
+   },
+   "3.1.1": {
+    "py3_wheel": {
+     "filename": "flask-3.1.1-py3-none-any.whl",
+     "sha256": "07aae2bb5eaf77993ef57e357491839f5fd9f4dc281593a81a9e4d79a24f295c",
+     "url": "https://files.pythonhosted.org/packages/3d/68/9d4508e893976286d2ead7f8f571314af6c2037af34853a30fd769c02e9d/flask-3.1.1-py3-none-any.whl"
+    },
+    "upload": "2025-05-13T15:01:15.591997Z"
+   },
+   "3.1.2": {
+    "py3_wheel": {
+     "filename": "flask-3.1.2-py3-none-any.whl",
+     "sha256": "ca1d8112ec8a6158cc29ea4858963350011b5c846a414cdb7a954aa9e967d03c",
+     "url": "https://files.pythonhosted.org/packages/ec/f9/7f9263c5695f4bd0023734af91bedb2ff8209e8de6ead162f35d8dc762fd/flask-3.1.2-py3-none-any.whl"
+    },
+    "upload": "2025-08-19T21:03:19.499263Z"
+   },
+   "3.1.3": {
+    "py3_wheel": {
+     "filename": "flask-3.1.3-py3-none-any.whl",
+     "sha256": "f4bcbefc124291925f1a26446da31a5178f9483862233b23c0c96a20701f670c",
+     "url": "https://files.pythonhosted.org/packages/7f/9c/34f6962f9b9e9c71f6e5ed806e0d0ff03c9d1b0b2340088a0cf4bce09b18/flask-3.1.3-py3-none-any.whl"
+    },
+    "upload": "2026-02-19T05:00:56.027585Z"
+   }
+  }
+ },
+ "pygments": {
+  "license": "BSD-2-Clause",
+  "releases": {
+   "0.10": {
+    "py3_wheel": null,
+    "upload": "2008-05-06T16:37:58Z"
+   },
+   "0.11": {
+    "py3_wheel": null,
+    "upload": "2008-08-23T21:02:20Z"
+   },
+   "0.11.1": {
+    "py3_wheel": null,
+    "upload": "2008-08-24T18:15:42Z"
+   },
+   "0.5": {
+    "py3_wheel": null,
+    "upload": "2006-10-30T10:24:29Z"
+   },
+   "0.5.1": {
+    "py3_wheel": null,
+    "upload": "2006-10-30T16:09:46Z"
+   },
+   "0.6": {
+    "py3_wheel": null,
+    "upload": "2006-12-20T21:36:45Z"
+   },
+   "0.7": {
+    "py3_wheel": null,
+    "upload": "2007-02-14T22:10:16Z"
+   },
+   "0.7.1": {
+    "py3_wheel": null,
+    "upload": "2007-02-15T19:54:28Z"
+   },
+   "0.8": {
+    "py3_wheel": null,
+    "upload": "2007-05-30T14:54:29Z"
+   },
+   "0.8.1": {
+    "py3_wheel": null,
+    "upload": "2007-06-27T18:58:01Z"
+   },
+   "0.9": {
+    "py3_wheel": null,
+    "upload": "2007-10-14T20:49:26Z"
+   },
+   "1.0": {
+    "py3_wheel": null,
+    "upload": "2008-11-23T18:06:41Z"
+   },
+   "1.1": {
+    "py3_wheel": null,
+    "upload": "2009-09-11T15:55:55.131636Z"
+   },
+   "1.1.1": {
+    "py3_wheel": null,
+    "upload": "2009-09-15T12:43:00.773052Z"
+   },
+   "1.2": {
+    "py3_wheel": null,
+    "upload": "2010-01-01T20:21:12.679147Z"
+   },
+   "1.2.1": {
+    "py3_wheel": null,
+    "upload": "2010-01-02T15:17:26.327611Z"
+   },
+   "1.2.2": {
+    "py3_wheel": null,
+    "upload": "2010-01-02T23:19:55.432535Z"
+   },
+   "1.3": {
+    "py3_wheel": null,
+    "upload": "2010-03-01T21:23:37.668556Z"
+   },
+   "1.3.1": {
+    "py3_wheel": null,
+    "upload": "2010-03-05T22:51:20.112086Z"
+   },
+   "1.4": {
+    "py3_wheel": null,
+    "upload": "2011-01-03T18:07:11.091029Z"
+   },
+   "1.5": {
+    "py3_wheel": null,
+    "upload": "2012-03-10T22:11:53.070908Z"
+   },
+   "1.6": {
+    "py3_wheel": null,
+    "upload": "2013-02-05T08:15:32.859018Z"
+   },
+   "1.6rc1": {
+    "py3_wheel": null,
+    "upload": "2013-01-09T16:48:37.820574Z"
+   },
+   "2.0": {
+    "py3_wheel": {
+     "filename": "Pygments-2.0-py3-none-any.whl",
+     "sha256": "90889e55af788d0a53c470fd1a324a9b7090cf4811e84de5e967dea9878a5fb6",
+     "url": "https://files.pythonhosted.org/packages/b0/df/f3b9f10d4bdad8c9831ae234972fdd48b14c94bfd808240e0ecb306932a4/Pygments-2.0-py3-none-any.whl"
+    },
+    "upload": "2014-11-09T18:30:01.681844Z"
+   },
+   "2.0.1": {
+    "py3_wheel": {
+     "filename": "Pygments-2.0.1-py3-none-any.whl",
+     "sha256": "668c8e665b935f623859c13213e1bc9b33fd19feec4db7c2f8e855c1c8c559d7",
+     "url": "https://files.pythonhosted.org/packages/19/2f/a5ff1b61ee66ebf0cffc69137b1c9dc021fc85c338f7da56fc43b21479d7/Pygments-2.0.1-py3-none-any.whl"
+    },
+    "upload": "2014-11-10T15:50:01.887902Z"
+   },
+   "2.0.2": {
+    "py3_wheel": {
+     "filename": "Pygments-2.0.2-py3-none-any.whl",
+     "sha256": "5ded2fa9094fd7dfeb3da92636409fd702a0d07d606283504d7ee04401cee5cb",
+     "url": "https://files.pythonhosted.org/packages/87/e3/cadb43a197476ec0adef73292ea7ea188f2b0531188eebc150905d3ed78c/Pygments-2.0.2-py3-none-any.whl"
+    },
+    "upload": "2015-01-20T07:03:03.580754Z"
+   },
+   "2.0rc1": {
+    "py3_wheel": {
+     "filename": "Pygments-2.0rc1-py3-none-any.whl",
+     "sha256": "09cef2a03fa86f92219967f15e318dede2f006c8b75a8494ad57c35794751076",
+     "url": "https://files.pythonhosted.org/packages/b9/96/091dd95f93e2f07f0adf5776c1179e2b6f83fbfb03fe7f343d179f366dff/Pygments-2.0rc1-py3-none-any.whl"
+    },
+    "upload": "2014-10-16T10:20:35.047636Z"
+   },
+   "2.1": {
+    "py3_wheel": {
+     "filename": "Pygments-2.1-py3-none-any.whl",
+     "sha256": "148e04b185d3541b8d702e8cde3ee5acd06b31cc0d474127baba9f4652b2aaf1",
+     "url": "https://files.pythonhosted.org/packages/6c/9e/995fd69b4577a2011d610d3976d92551a0ffc642163ceacaa9e58977b28a/Pygments-2.1-py3-none-any.whl"
+    },
+    "upload": "2016-01-17T15:51:02.355600Z"
+   },
+   "2.1.1": {
+    "py3_wheel": null,
+    "upload": "2016-02-14T14:06:01.553124Z"
+   },
+   "2.1.2": {
+    "py3_wheel": null,
+    "upload": "2016-02-29T15:05:09.747534Z"
+   },
+   "2.1.3": {
+    "py3_wheel": null,
+    "upload": "2016-03-02T07:15:27.282302Z"
+   },
+   "2.10.0": {
+    "py3_wheel": {
+     "filename": "Pygments-2.10.0-py3-none-any.whl",
+     "sha256": "b8e67fe6af78f492b3c4b3e2970c0624cbf08beb1e493b2c99b9fa1b67a20380",
+     "url": "https://files.pythonhosted.org/packages/78/c8/8d9be2f72d8f465461f22b5f199c04f7ada933add4dae6e2468133c17471/Pygments-2.10.0-py3-none-any.whl"
+    },
+    "upload": "2021-08-15T10:53:28.418232Z"
+   },
+   "2.11.0": {
+    "py3_wheel": {
+     "filename": "Pygments-2.11.0-py3-none-any.whl",
+     "sha256": "ac8098bfc40b8e1091ad7c13490c7f4797e401d0972e8fcfadde90ffb3ed4ea9",
+     "url": "https://files.pythonhosted.org/packages/07/4c/8add7ee4771c3e217f4d3a7180c60954b9dcab8cee02161fc44044cb1c32/Pygments-2.11.0-py3-none-any.whl"
+    },
+    "upload": "2021-12-30T13:52:52.674326Z"
+   },
+   "2.11.1": {
+    "py3_wheel": {
+     "filename": "Pygments-2.11.1-py3-none-any.whl",
+     "sha256": "9135c1af61eec0f650cd1ea1ed8ce298e54d56bcd8cc2ef46edd7702c171337c",
+     "url": "https://files.pythonhosted.org/packages/61/f1/37071192452df97f9b952707515703e86e3f7123c2ed8a4010043acbc362/Pygments-2.11.1-py3-none-any.whl"
+    },
+    "upload": "2021-12-31T14:59:09.681112Z"
+   },
+   "2.11.2": {
+    "py3_wheel": {
+     "filename": "Pygments-2.11.2-py3-none-any.whl",
+     "sha256": "44238f1b60a76d78fc8ca0528ee429702aae011c265fe6a8dd8b63049ae41c65",
+     "url": "https://files.pythonhosted.org/packages/1d/17/ed4d2df187995561b28f1073df24137cb750e12f9879d291cc8ab67c65d2/Pygments-2.11.2-py3-none-any.whl"
+    },
+    "upload": "2022-01-06T11:16:10.736895Z"
+   },
+   "2.12.0": {
+    "py3_wheel": {
+     "filename": "Pygments-2.12.0-py3-none-any.whl",
+     "sha256": "dc9c10fb40944260f6ed4c688ece0cd2048414940f1cea51b8b226318411c519",
+     "url": "https://files.pythonhosted.org/packages/5c/8e/1d9017950034297fffa336c72e693a5b51bbf85141b24a763882cf1977b5/Pygments-2.12.0-py3-none-any.whl"
+    },
+    "upload": "2022-04-24T13:37:38.352532Z"
+   },
+   "2.13.0": {
+    "py3_wheel": {
+     "filename": "Pygments-2.13.0-py3-none-any.whl",
+     "sha256": "f643f331ab57ba3c9d89212ee4a2dabc6e94f117cf4eefde99a0574720d14c42",
+     "url": "https://files.pythonhosted.org/packages/4f/82/672cd382e5b39ab1cd422a672382f08a1fb3d08d9e0c0f3707f33a52063b/Pygments-2.13.0-py3-none-any.whl"
+    },
+    "upload": "2022-08-15T16:03:20.040931Z"
+   },
+   "2.14.0": {
+    "py3_wheel": {
+     "filename": "Pygments-2.14.0-py3-none-any.whl",
+     "sha256": "fa7bd7bd2771287c0de303af8bfdfc731f51bd2c6a47ab69d117138893b82717",
+     "url": "https://files.pythonhosted.org/packages/0b/42/d9d95cc461f098f204cd20c85642ae40fbff81f74c300341b8d0e0df14e0/Pygments-2.14.0-py3-none-any.whl"
+    },
+    "upload": "2023-01-01T08:52:51.439424Z"
+   },
+   "2.15.0": {
+    "py3_wheel": {
+     "filename": "Pygments-2.15.0-py3-none-any.whl",
+     "sha256": "77a3299119af881904cd5ecd1ac6a66214b6e9bed1f2db16993b54adede64094",
+     "url": "https://files.pythonhosted.org/packages/08/4c/c587fc05d6f15f4deff971cb1a5b624429d6187c19f7274a50670edf3ec8/Pygments-2.15.0-py3-none-any.whl"
+    },
+    "upload": "2023-04-10T12:52:02.960485Z"
+   },
+   "2.15.1": {
+    "py3_wheel": {
+     "filename": "Pygments-2.15.1-py3-none-any.whl",
+     "sha256": "db2db3deb4b4179f399a09054b023b6a586b76499d36965813c71aa8ed7b5fd1",
+     "url": "https://files.pythonhosted.org/packages/34/a7/37c8d68532ba71549db4212cb036dbd6161b40e463aba336770e80c72f84/Pygments-2.15.1-py3-none-any.whl"
+    },
+    "upload": "2023-04-18T18:49:18.695613Z"
+   },
+   "2.16.0": {
+    "py3_wheel": {
+     "filename": "Pygments-2.16.0-py3-none-any.whl",
+     "sha256": "90e046f72a58b65edd7e6bd99926ffa1b9d19e23db166905046bea0069c0894d",
+     "url": "https://files.pythonhosted.org/packages/ec/9a/40aa8248006cbe35b8bffc83cfca0ffdf68306d4354bca334a25b4b275a0/Pygments-2.16.0-py3-none-any.whl"
+    },
+    "upload": "2023-08-06T12:43:39.736665Z"
+   },
+   "2.16.1": {
+    "py3_wheel": {
+     "filename": "Pygments-2.16.1-py3-none-any.whl",
+     "sha256": "13fc09fa63bc8d8671a6d247e1eb303c4b343eaee81d861f3404db2935653692",
+     "url": "https://files.pythonhosted.org/packages/43/88/29adf0b44ba6ac85045e63734ae0997d3c58d8b1a91c914d240828d0d73d/Pygments-2.16.1-py3-none-any.whl"
+    },
+    "upload": "2023-08-06T15:14:51.905335Z"
+   },
+   "2.17.0": {
+    "py3_wheel": {
+     "filename": "pygments-2.17.0-py3-none-any.whl",
+     "sha256": "cd0c46944b2551af02ecc15961050182ea120d3895000e2676160820f3421527",
+     "url": "https://files.pythonhosted.org/packages/5b/66/a48025f51da4dec44c7a3de9b643fdc34ffb92ad1f2b3e90ebc6305d2c0f/pygments-2.17.0-py3-none-any.whl"
+    },
+    "upload": "2023-11-18T13:38:28.220612Z"
+   },
+   "2.17.1": {
+    "py3_wheel": {
+     "filename": "pygments-2.17.1-py3-none-any.whl",
+     "sha256": "1b37f1b1e1bff2af52ecaf28cc601e2ef7077000b227a0675da25aef85784bc4",
+     "url": "https://files.pythonhosted.org/packages/4f/34/6a8073bd275d7034476b4af94a5f3ca206b86e4c206a61eeb4e3d73b4a06/pygments-2.17.1-py3-none-any.whl"
+    },
+    "upload": "2023-11-19T08:18:45.381678Z"
+   },
+   "2.17.2": {
+    "py3_wheel": {
+     "filename": "pygments-2.17.2-py3-none-any.whl",
+     "sha256": "b27c2826c47d0f3219f29554824c30c5e8945175d888647acd804ddd04af846c",
+     "url": "https://files.pythonhosted.org/packages/97/9c/372fef8377a6e340b1704768d20daaded98bf13282b5327beb2e2fe2c7ef/pygments-2.17.2-py3-none-any.whl"
+    },
+    "upload": "2023-11-21T20:43:49.423320Z"
+   },
+   "2.18.0": {
+    "py3_wheel": {
+     "filename": "pygments-2.18.0-py3-none-any.whl",
+     "sha256": "b8e6aca0523f3ab76fee51799c488e38782ac06eafcf95e7ba832985c8e7b13a",
+     "url": "https://files.pythonhosted.org/packages/f7/3f/01c8b82017c199075f8f788d0d906b9ffbbc5a47dc9918a945e13d5a2bda/pygments-2.18.0-py3-none-any.whl"
+    },
+    "upload": "2024-05-04T13:41:57.345734Z"
+   },
+   "2.19.0": {
+    "py3_wheel": {
+     "filename": "pygments-2.19.0-py3-none-any.whl",
+     "sha256": "4755e6e64d22161d5b61432c0600c923c5927214e7c956e31c23923c89251a9b",
+     "url": "https://files.pythonhosted.org/packages/20/dc/fde3e7ac4d279a331676829af4afafd113b34272393d73f610e8f0329221/pygments-2.19.0-py3-none-any.whl"
+    },
+    "upload": "2025-01-05T14:11:12.158477Z"
+   },
+   "2.19.1": {
+    "py3_wheel": {
+     "filename": "pygments-2.19.1-py3-none-any.whl",
+     "sha256": "9ea1544ad55cecf4b8242fab6dd35a93bbce657034b0611ee383099054ab6d8c",
+     "url": "https://files.pythonhosted.org/packages/8a/0b/9fcc47d19c48b59121088dd6da2488a49d5f72dacf8262e2790a1d2c7d15/pygments-2.19.1-py3-none-any.whl"
+    },
+    "upload": "2025-01-06T17:26:25.553040Z"
+   },
+   "2.19.2": {
+    "py3_wheel": {
+     "filename": "pygments-2.19.2-py3-none-any.whl",
+     "sha256": "86540386c03d588bb81d44bc3928634ff26449851e99741617ecb9037ee5ec0b",
+     "url": "https://files.pythonhosted.org/packages/c7/21/705964c7812476f378728bdf590ca4b771ec72385c533964653c68e86bdc/pygments-2.19.2-py3-none-any.whl"
+    },
+    "upload": "2025-06-21T13:39:07.939730Z"
+   },
+   "2.2.0": {
+    "py3_wheel": null,
+    "upload": "2017-01-22T21:22:37.819621Z"
+   },
+   "2.20.0": {
+    "py3_wheel": {
+     "filename": "pygments-2.20.0-py3-none-any.whl",
+     "sha256": "81a9e26dd42fd28a23a2d169d86d7ac03b46e2f8b59ed4698fb4785f946d0176",
+     "url": "https://files.pythonhosted.org/packages/f4/7e/a72dd26f3b0f4f2bf1dd8923c85f7ceb43172af56d63c7383eb62b332364/pygments-2.20.0-py3-none-any.whl"
+    },
+    "upload": "2026-03-29T13:29:30.038266Z"
+   },
+   "2.21.0": {
+    "py3_wheel": {
+     "filename": "pygments-2.21.0-py3-none-any.whl",
+     "sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+     "url": "https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl"
+    },
+    "upload": "2026-08-17T08:02:44.912148Z"
+   },
+   "2.3.0": {
+    "py3_wheel": null,
+    "upload": "2018-11-25T10:46:58.777583Z"
+   },
+   "2.3.1": {
+    "py3_wheel": null,
+    "upload": "2018-12-16T16:31:17.799503Z"
+   },
+   "2.4.0": {
+    "py3_wheel": null,
+    "upload": "2019-05-08T17:46:30.908664Z"
+   },
+   "2.4.1": {
+    "py3_wheel": null,
+    "upload": "2019-05-24T19:04:10.188818Z"
+   },
+   "2.4.2": {
+    "py3_wheel": null,
+    "upload": "2019-05-28T05:01:50.401271Z"
+   },
+   "2.5.1": {
+    "py3_wheel": null,
+    "upload": "2019-11-26T18:21:24.335022Z"
+   },
+   "2.5.2": {
+    "py3_wheel": null,
+    "upload": "2019-11-29T05:27:22.539972Z"
+   },
+   "2.6.0": {
+    "py3_wheel": {
+     "filename": "Pygments-2.6.0-py3-none-any.whl",
+     "sha256": "ccfb2441778d5825f5cb3741c91e1c9f79bb459622454fc29cd47356338392c6",
+     "url": "https://files.pythonhosted.org/packages/b1/f1/b029e6454e6ce6965e806ba9c8152cbeb6eab080068576cb48767fd8ff4e/Pygments-2.6.0-py3-none-any.whl"
+    },
+    "upload": "2020-03-08T09:25:47.878041Z"
+   },
+   "2.6.1": {
+    "py3_wheel": {
+     "filename": "Pygments-2.6.1-py3-none-any.whl",
+     "sha256": "ff7a40b4860b727ab48fad6360eb351cc1b33cbf9b15a0f689ca5353e9463324",
+     "url": "https://files.pythonhosted.org/packages/2d/68/106af3ae51daf807e9cdcba6a90e518954eb8b70341cee52995540a53ead/Pygments-2.6.1-py3-none-any.whl"
+    },
+    "upload": "2020-03-08T09:30:04.561287Z"
+   },
+   "2.7.0": {
+    "py3_wheel": {
+     "filename": "Pygments-2.7.0-py3-none-any.whl",
+     "sha256": "2df50d16b45b977217e02cba6c8422aaddb859f3d0570a88e09b00eafae89c6e",
+     "url": "https://files.pythonhosted.org/packages/5e/ac/cc00398eccce66515a8acac52afa3e51bbe9a8080e9f232aa91cbb041856/Pygments-2.7.0-py3-none-any.whl"
+    },
+    "upload": "2020-09-12T16:02:47.757922Z"
+   },
+   "2.7.1": {
+    "py3_wheel": {
+     "filename": "Pygments-2.7.1-py3-none-any.whl",
+     "sha256": "307543fe65c0947b126e83dd5a61bd8acbd84abec11f43caebaf5534cbc17998",
+     "url": "https://files.pythonhosted.org/packages/d7/72/49a7db1b245c13d0e38cfdc96c1adf6e3bd16a7a0dceb7b25faa6612353b/Pygments-2.7.1-py3-none-any.whl"
+    },
+    "upload": "2020-09-17T07:05:26.103727Z"
+   },
+   "2.7.2": {
+    "py3_wheel": {
+     "filename": "Pygments-2.7.2-py3-none-any.whl",
+     "sha256": "88a0bbcd659fcb9573703957c6b9cff9fab7295e6e76db54c9d00ae42df32773",
+     "url": "https://files.pythonhosted.org/packages/d8/cf/d7e48846e10ac4f8b89d489cec3dc9c2804a825f812c851559cfbcc251cc/Pygments-2.7.2-py3-none-any.whl"
+    },
+    "upload": "2020-10-24T14:24:00.173131Z"
+   },
+   "2.7.3": {
+    "py3_wheel": {
+     "filename": "Pygments-2.7.3-py3-none-any.whl",
+     "sha256": "f275b6c0909e5dafd2d6269a656aa90fa58ebf4a74f8fcf9053195d226b24a08",
+     "url": "https://files.pythonhosted.org/packages/85/c5/c437c383d5917fae9782eb6588bec8aff931afe13c76b9e8c03dacee9beb/Pygments-2.7.3-py3-none-any.whl"
+    },
+    "upload": "2020-12-06T13:14:08.815198Z"
+   },
+   "2.7.4": {
+    "py3_wheel": {
+     "filename": "Pygments-2.7.4-py3-none-any.whl",
+     "sha256": "bc9591213a8f0e0ca1a5e68a479b4887fdc3e75d0774e5c71c31920c427de435",
+     "url": "https://files.pythonhosted.org/packages/17/e3/c7ea888bd6e9849c60b1f378637850265177ed01297137f544a7ecf7d7ba/Pygments-2.7.4-py3-none-any.whl"
+    },
+    "upload": "2021-01-12T07:11:24.268232Z"
+   },
+   "2.8.0": {
+    "py3_wheel": {
+     "filename": "Pygments-2.8.0-py3-none-any.whl",
+     "sha256": "b21b072d0ccdf29297a82a2363359d99623597b8a265b8081760e4d0f7153c88",
+     "url": "https://files.pythonhosted.org/packages/d4/ef/881b14d3ad4d6a86384d63bfbb87205161e4fc46420526380ec209a12e17/Pygments-2.8.0-py3-none-any.whl"
+    },
+    "upload": "2021-02-14T14:13:44.932542Z"
+   },
+   "2.8.1": {
+    "py3_wheel": {
+     "filename": "Pygments-2.8.1-py3-none-any.whl",
+     "sha256": "534ef71d539ae97d4c3a4cf7d6f110f214b0e687e92f9cb9d2a3b0d3101289c8",
+     "url": "https://files.pythonhosted.org/packages/3a/80/a52c0a7c5939737c6dca75a831e89658ecb6f590fb7752ac777d221937b9/Pygments-2.8.1-py3-none-any.whl"
+    },
+    "upload": "2021-03-07T08:04:04.476996Z"
+   },
+   "2.9.0": {
+    "py3_wheel": {
+     "filename": "Pygments-2.9.0-py3-none-any.whl",
+     "sha256": "d66e804411278594d764fc69ec36ec13d9ae9147193a1740cd34d272ca383b8e",
+     "url": "https://files.pythonhosted.org/packages/a6/c9/be11fce9810793676017f79ffab3c6cb18575844a6c7b8d4ed92f95de604/Pygments-2.9.0-py3-none-any.whl"
+    },
+    "upload": "2021-05-03T16:09:56.022946Z"
+   }
+  }
+ },
+ "werkzeug": {
+  "license": "BSD-3-Clause",
+  "releases": {
+   "0.1": {
+    "py3_wheel": null,
+    "upload": "2007-12-09T18:29:42Z"
+   },
+   "0.10": {
+    "py3_wheel": null,
+    "upload": "2015-01-29T23:03:27.649324Z"
+   },
+   "0.10.1": {
+    "py3_wheel": null,
+    "upload": "2015-02-03T22:00:36.925643Z"
+   },
+   "0.10.2": {
+    "py3_wheel": null,
+    "upload": "2015-03-26T12:40:44.721007Z"
+   },
+   "0.10.4": {
+    "py3_wheel": null,
+    "upload": "2015-03-26T15:50:04.309352Z"
+   },
+   "0.11": {
+    "py3_wheel": null,
+    "upload": "2015-11-08T14:55:35.129725Z"
+   },
+   "0.11.1": {
+    "py3_wheel": null,
+    "upload": "2015-11-10T11:46:50.028693Z"
+   },
+   "0.11.10": {
+    "py3_wheel": null,
+    "upload": "2016-05-24T09:19:45.920201Z"
+   },
+   "0.11.11": {
+    "py3_wheel": null,
+    "upload": "2016-08-31T13:13:13.569766Z"
+   },
+   "0.11.12": {
+    "py3_wheel": null,
+    "upload": "2016-12-26T14:10:37.995561Z"
+   },
+   "0.11.13": {
+    "py3_wheel": null,
+    "upload": "2016-12-26T18:56:10.800900Z"
+   },
+   "0.11.14": {
+    "py3_wheel": null,
+    "upload": "2016-12-30T22:13:11.218170Z"
+   },
+   "0.11.15": {
+    "py3_wheel": null,
+    "upload": "2016-12-30T22:49:45.111086Z"
+   },
+   "0.11.2": {
+    "py3_wheel": null,
+    "upload": "2015-11-12T09:23:13.349574Z"
+   },
+   "0.11.3": {
+    "py3_wheel": null,
+    "upload": "2015-12-19T23:13:44.475252Z"
+   },
+   "0.11.4": {
+    "py3_wheel": null,
+    "upload": "2016-02-14T17:54:32.425895Z"
+   },
+   "0.11.5": {
+    "py3_wheel": null,
+    "upload": "2016-03-22T19:39:01.727179Z"
+   },
+   "0.11.6": {
+    "py3_wheel": null,
+    "upload": "2016-04-14T13:48:49.136213Z"
+   },
+   "0.11.7": {
+    "py3_wheel": null,
+    "upload": "2016-04-14T17:38:12.305496Z"
+   },
+   "0.11.8": {
+    "py3_wheel": null,
+    "upload": "2016-04-15T13:00:40.033638Z"
+   },
+   "0.11.9": {
+    "py3_wheel": null,
+    "upload": "2016-04-24T18:31:46.225376Z"
+   },
+   "0.12": {
+    "py3_wheel": null,
+    "upload": "2017-03-10T11:22:05.946232Z"
+   },
+   "0.12.1": {
+    "py3_wheel": null,
+    "upload": "2017-03-15T17:08:16.724916Z"
+   },
+   "0.12.2": {
+    "py3_wheel": null,
+    "upload": "2017-05-16T06:37:43.007111Z"
+   },
+   "0.13": {
+    "py3_wheel": null,
+    "upload": "2017-12-07T17:33:16.551759Z"
+   },
+   "0.14": {
+    "py3_wheel": null,
+    "upload": "2017-12-31T13:32:12.698457Z"
+   },
+   "0.14.1": {
+    "py3_wheel": null,
+    "upload": "2017-12-31T21:16:45.230905Z"
+   },
+   "0.15.0": {
+    "py3_wheel": null,
+    "upload": "2019-03-19T17:24:16.696222Z"
+   },
+   "0.15.1": {
+    "py3_wheel": null,
+    "upload": "2019-03-21T17:01:20.710830Z"
+   },
+   "0.15.2": {
+    "py3_wheel": null,
+    "upload": "2019-04-02T17:26:06.132673Z"
+   },
+   "0.15.3": {
+    "py3_wheel": null,
+    "upload": "2019-05-14T21:10:46.087817Z"
+   },
+   "0.15.4": {
+    "py3_wheel": null,
+    "upload": "2019-05-15T01:49:48.349247Z"
+   },
+   "0.15.5": {
+    "py3_wheel": null,
+    "upload": "2019-07-17T15:31:42.496308Z"
+   },
+   "0.15.6": {
+    "py3_wheel": null,
+    "upload": "2019-09-04T20:09:10.936827Z"
+   },
+   "0.16.0": {
+    "py3_wheel": null,
+    "upload": "2019-09-19T14:39:43.445959Z"
+   },
+   "0.16.1": {
+    "py3_wheel": null,
+    "upload": "2020-01-27T04:13:55.856104Z"
+   },
+   "0.2": {
+    "py3_wheel": null,
+    "upload": "2008-02-13T22:38:53Z"
+   },
+   "0.3": {
+    "py3_wheel": null,
+    "upload": "2008-06-14T16:14:16Z"
+   },
+   "0.3.1": {
+    "py3_wheel": null,
+    "upload": "2008-06-24T15:26:00Z"
+   },
+   "0.4": {
+    "py3_wheel": null,
+    "upload": "2008-11-23T14:49:54Z"
+   },
+   "0.4.1": {
+    "py3_wheel": null,
+    "upload": "2009-01-11T10:45:11Z"
+   },
+   "0.5": {
+    "py3_wheel": null,
+    "upload": "2009-04-25T00:16:55.583911Z"
+   },
+   "0.5.1": {
+    "py3_wheel": null,
+    "upload": "2009-07-09T22:15:10.462981Z"
+   },
+   "0.6": {
+    "py3_wheel": null,
+    "upload": "2010-02-19T00:06:42.901390Z"
+   },
+   "0.6.1": {
+    "py3_wheel": null,
+    "upload": "2010-04-13T00:16:33.070780Z"
+   },
+   "0.6.2": {
+    "py3_wheel": null,
+    "upload": "2010-04-23T18:05:38.478682Z"
+   },
+   "0.7": {
+    "py3_wheel": null,
+    "upload": "2011-07-24T17:46:37.364598Z"
+   },
+   "0.7.1": {
+    "py3_wheel": null,
+    "upload": "2011-07-26T12:25:43.570634Z"
+   },
+   "0.7.2": {
+    "py3_wheel": null,
+    "upload": "2011-09-30T12:48:57.359600Z"
+   },
+   "0.8": {
+    "py3_wheel": null,
+    "upload": "2011-09-29T23:55:03.285752Z"
+   },
+   "0.8.1": {
+    "py3_wheel": null,
+    "upload": "2011-09-30T12:50:19.643381Z"
+   },
+   "0.8.2": {
+    "py3_wheel": null,
+    "upload": "2011-12-16T15:53:06.624202Z"
+   },
+   "0.8.3": {
+    "py3_wheel": null,
+    "upload": "2012-02-05T11:10:46.623596Z"
+   },
+   "0.9": {
+    "py3_wheel": null,
+    "upload": "2013-06-13T08:27:11.739805Z"
+   },
+   "0.9.1": {
+    "py3_wheel": null,
+    "upload": "2013-06-14T08:51:26.282409Z"
+   },
+   "0.9.2": {
+    "py3_wheel": null,
+    "upload": "2013-07-18T15:06:56.376314Z"
+   },
+   "0.9.3": {
+    "py3_wheel": null,
+    "upload": "2013-07-25T15:00:47.912248Z"
+   },
+   "0.9.4": {
+    "py3_wheel": null,
+    "upload": "2013-08-25T23:20:28.045258Z"
+   },
+   "0.9.5": {
+    "py3_wheel": null,
+    "upload": "2014-06-06T19:18:48.265802Z"
+   },
+   "0.9.6": {
+    "py3_wheel": null,
+    "upload": "2014-06-07T10:34:38.945391Z"
+   },
+   "1.0.0": {
+    "py3_wheel": null,
+    "upload": "2020-02-06T20:25:34.075811Z"
+   },
+   "1.0.0rc1": {
+    "py3_wheel": null,
+    "upload": "2020-01-31T16:58:39.887495Z"
+   },
+   "1.0.1": {
+    "py3_wheel": null,
+    "upload": "2020-03-31T18:03:34.839910Z"
+   },
+   "2.0.0": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.0.0-py3-none-any.whl",
+     "sha256": "64c02f6495ba01eddd6625b3675f357cd358a73f1e38458a56ad86c5baa30b53",
+     "url": "https://files.pythonhosted.org/packages/ff/1d/960bb4017c68674a1cb099534840f18d3def3ce44aed12b5ed8b78e0153e/Werkzeug-2.0.0-py3-none-any.whl"
+    },
+    "upload": "2021-05-11T20:26:15.837280Z"
+   },
+   "2.0.0rc1": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.0.0rc1-py3-none-any.whl",
+     "sha256": "da387793699ecef58d5a7dc24b20f49a6d545dc4234265ced1997abf0a2da03e",
+     "url": "https://files.pythonhosted.org/packages/dd/87/5a0cbcabc5884507ad60bde6606b0d6b4c0067992190727011c94d6f93f9/Werkzeug-2.0.0rc1-py3-none-any.whl"
+    },
+    "upload": "2021-02-08T15:20:44.821674Z"
+   },
+   "2.0.0rc2": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.0.0rc2-py3-none-any.whl",
+     "sha256": "16d1ef7cdafd6311b933e25903286f347ec8e02468dc3c320d9583dbb4ca998b",
+     "url": "https://files.pythonhosted.org/packages/25/4f/898a560dd4131a8c93845f31afe84e9699330fb5affd2acc6265ce6c9299/Werkzeug-2.0.0rc2-py3-none-any.whl"
+    },
+    "upload": "2021-03-03T20:45:59.712747Z"
+   },
+   "2.0.0rc3": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.0.0rc3-py3-none-any.whl",
+     "sha256": "ff80a8377526eb9a730148a8646a2b4e4217c519b6b55cc1b6138f666c52f57c",
+     "url": "https://files.pythonhosted.org/packages/0c/ca/9aa0164bf65fd31692f816fec3f7fdb94d8f2844b2517aec7c6bcaac1cf0/Werkzeug-2.0.0rc3-py3-none-any.whl"
+    },
+    "upload": "2021-03-17T20:42:05.949344Z"
+   },
+   "2.0.0rc4": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.0.0rc4-py3-none-any.whl",
+     "sha256": "7fff67401402b565044b26c09201177e62ea212f9c9b809f7624481dd8421975",
+     "url": "https://files.pythonhosted.org/packages/b2/51/44cfc65463f6d763b863fbcdfb2a2e367e403d4299b67ae7f163bb2bd309/Werkzeug-2.0.0rc4-py3-none-any.whl"
+    },
+    "upload": "2021-04-16T15:35:25.409568Z"
+   },
+   "2.0.0rc5": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.0.0rc5-py3-none-any.whl",
+     "sha256": "bde529cfaf9f42e94365e14b8dea5a76b0dcea8862957a4afacba996a367a8ff",
+     "url": "https://files.pythonhosted.org/packages/69/90/f631f060164473d5c5c2c56b342572b2b44762440e4ae09df7f5674b9d21/Werkzeug-2.0.0rc5-py3-none-any.whl"
+    },
+    "upload": "2021-05-03T14:16:08.217777Z"
+   },
+   "2.0.1": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.0.1-py3-none-any.whl",
+     "sha256": "6c1ec500dcdba0baa27600f6a22f6333d8b662d22027ff9f6202e3367413caa8",
+     "url": "https://files.pythonhosted.org/packages/bd/24/11c3ea5a7e866bf2d97f0501d0b4b1c9bbeade102bb4b588f0d2919a5212/Werkzeug-2.0.1-py3-none-any.whl"
+    },
+    "upload": "2021-05-17T23:16:08.271054Z"
+   },
+   "2.0.2": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.0.2-py3-none-any.whl",
+     "sha256": "63d3dc1cf60e7b7e35e97fa9861f7397283b75d765afcaefd993d6046899de8f",
+     "url": "https://files.pythonhosted.org/packages/1e/73/51137805d1b8d97367a8a77cae4a792af14bb7ce58fbd071af294c740cf0/Werkzeug-2.0.2-py3-none-any.whl"
+    },
+    "upload": "2021-10-06T00:27:10.617520Z"
+   },
+   "2.0.3": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.0.3-py3-none-any.whl",
+     "sha256": "1421ebfc7648a39a5c58c601b154165d05cf47a3cd0ccb70857cbdacf6c8f2b8",
+     "url": "https://files.pythonhosted.org/packages/f4/f3/22afbdb20cc4654b10c98043414a14057cd27fdba9d4ae61cea596000ba2/Werkzeug-2.0.3-py3-none-any.whl"
+    },
+    "upload": "2022-02-07T21:04:36.336331Z"
+   },
+   "2.1.0": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.1.0-py3-none-any.whl",
+     "sha256": "094ecfc981948f228b30ee09dbfe250e474823b69b9b1292658301b5894bbf08",
+     "url": "https://files.pythonhosted.org/packages/dc/67/8b93ea73e9d3b2fb1761a589f1554d0ab156a0f960f3d23b4a79a70de49b/Werkzeug-2.1.0-py3-none-any.whl"
+    },
+    "upload": "2022-03-28T17:55:57.161844Z"
+   },
+   "2.1.1": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.1.1-py3-none-any.whl",
+     "sha256": "3c5493ece8268fecdcdc9c0b112211acd006354723b280d643ec732b6d4063d6",
+     "url": "https://files.pythonhosted.org/packages/13/3c/07aab80ab09ea9a7dc1a312225124d8cfa4dcfb0cdc68e61f60819beb36c/Werkzeug-2.1.1-py3-none-any.whl"
+    },
+    "upload": "2022-04-01T16:01:11.348545Z"
+   },
+   "2.1.2": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.1.2-py3-none-any.whl",
+     "sha256": "72a4b735692dd3135217911cbeaa1be5fa3f62bffb8745c5215420a03dc55255",
+     "url": "https://files.pythonhosted.org/packages/c4/44/f50f2d22cdfb6d56c03d1b4cc3cfa03ebee2f21b59a7768f151e43415ba5/Werkzeug-2.1.2-py3-none-any.whl"
+    },
+    "upload": "2022-04-28T17:39:34.966663Z"
+   },
+   "2.2.0": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.2.0-py3-none-any.whl",
+     "sha256": "81806f8a5b35e6cb1b39a6f28dabf0e123f069c8596119a1a9a43838870016cd",
+     "url": "https://files.pythonhosted.org/packages/d3/63/0e4cb01bc4fe5c62ce63587c9471645afdb8a1a3dc2fa1fe2b6a3fbb78f5/Werkzeug-2.2.0-py3-none-any.whl"
+    },
+    "upload": "2022-07-23T19:42:21.617714Z"
+   },
+   "2.2.0a1": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.2.0a1-py3-none-any.whl",
+     "sha256": "60ab4823078f08fdb36b5b83b35f1c422eab8c92929eba5487e1bd52d2316fd4",
+     "url": "https://files.pythonhosted.org/packages/79/d2/f7b8287d893e562043cbe141d907948d345c8368bb48a27ca7db4a5ee934/Werkzeug-2.2.0a1-py3-none-any.whl"
+    },
+    "upload": "2022-07-08T17:52:26.918437Z"
+   },
+   "2.2.1": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.2.1-py3-none-any.whl",
+     "sha256": "7e1db6a5ba6b9a8be061e47e900456355b8714c0f238b0313f53afce1a55a79a",
+     "url": "https://files.pythonhosted.org/packages/c0/93/d6d60870e47162ea6a1bbdd787649eea776b2a70618dd66ed87cb2238543/Werkzeug-2.2.1-py3-none-any.whl"
+    },
+    "upload": "2022-07-27T20:44:18.267345Z"
+   },
+   "2.2.2": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.2.2-py3-none-any.whl",
+     "sha256": "f979ab81f58d7318e064e99c4506445d60135ac5cd2e177a2de0089bfd4c9bd5",
+     "url": "https://files.pythonhosted.org/packages/c8/27/be6ddbcf60115305205de79c29004a0c6bc53cec814f733467b1bb89386d/Werkzeug-2.2.2-py3-none-any.whl"
+    },
+    "upload": "2022-08-08T21:44:13.251607Z"
+   },
+   "2.2.3": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.2.3-py3-none-any.whl",
+     "sha256": "56433961bc1f12533306c624f3be5e744389ac61d722175d543e1751285da612",
+     "url": "https://files.pythonhosted.org/packages/f6/f8/9da63c1617ae2a1dec2fbf6412f3a0cfe9d4ce029eccbda6e1e4258ca45f/Werkzeug-2.2.3-py3-none-any.whl"
+    },
+    "upload": "2023-02-14T17:18:42.614039Z"
+   },
+   "2.3.0": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.3.0-py3-none-any.whl",
+     "sha256": "340335057f72974d9281dbaf52c8090a9f9a59ba304ae814bf0656e6559c0020",
+     "url": "https://files.pythonhosted.org/packages/ac/a7/2dcb194867fee708cd10217f6d8efeb0ec340c12fd31791129ced5424664/Werkzeug-2.3.0-py3-none-any.whl"
+    },
+    "upload": "2023-04-25T18:04:46.796113Z"
+   },
+   "2.3.1": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.3.1-py3-none-any.whl",
+     "sha256": "69a4b8fcbb30a4c3fa81a5cebd961541273e4d222a4c08593b0b18312e14f64a",
+     "url": "https://files.pythonhosted.org/packages/9b/5a/6259e936ce9b9043293dd8473943f5e6bba244c2cb6e3e5354406dfb0700/Werkzeug-2.3.1-py3-none-any.whl"
+    },
+    "upload": "2023-04-27T13:44:10.679039Z"
+   },
+   "2.3.2": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.3.2-py3-none-any.whl",
+     "sha256": "b7b8bc1609f35ae8e45d48a9b58d7a4eb1e41eec148d37e977e5df6ebf3398b2",
+     "url": "https://files.pythonhosted.org/packages/80/b2/7b7467a8c766121d061bae61f378fc62726c49511c5c8ae435a76d146361/Werkzeug-2.3.2-py3-none-any.whl"
+    },
+    "upload": "2023-04-28T19:01:20.162319Z"
+   },
+   "2.3.3": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.3.3-py3-none-any.whl",
+     "sha256": "4866679a0722de00796a74086238bb3b98d90f423f05de039abb09315487254a",
+     "url": "https://files.pythonhosted.org/packages/d1/3d/2f818de3e6f693f215f1de41604ab8fad5c215b1b18eec70a2cc5900ff6c/Werkzeug-2.3.3-py3-none-any.whl"
+    },
+    "upload": "2023-05-01T15:32:32.548874Z"
+   },
+   "2.3.4": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.3.4-py3-none-any.whl",
+     "sha256": "48e5e61472fee0ddee27ebad085614ebedb7af41e88f687aaf881afb723a162f",
+     "url": "https://files.pythonhosted.org/packages/c2/2f/f0dc628295bd23571c962d5a349307d9c8796a05bfca6571659eaded38e2/Werkzeug-2.3.4-py3-none-any.whl"
+    },
+    "upload": "2023-05-08T20:11:38.812066Z"
+   },
+   "2.3.5": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.3.5-py3-none-any.whl",
+     "sha256": "26c6a6a63a8a8d10a8d4e13e7f10821772ff5f138909262e89e946717c72b857",
+     "url": "https://files.pythonhosted.org/packages/46/f9/c25e781ee706fd9f487048b6b639836b0a3e22547c9591de1b77343e4031/Werkzeug-2.3.5-py3-none-any.whl"
+    },
+    "upload": "2023-06-07T19:46:21.469248Z"
+   },
+   "2.3.6": {
+    "py3_wheel": {
+     "filename": "Werkzeug-2.3.6-py3-none-any.whl",
+     "sha256": "935539fa1413afbb9195b24880778422ed620c0fc09670945185cce4d91a8890",
+     "url": "https://files.pythonhosted.org/packages/ba/d6/8040faecaba2feb84e1647af174b3243c9b90c163c7ea407820839931efe/Werkzeug-2.3.6-py3-none-any.whl"
+    },
+    "upload": "2023-06-08T21:26:53.638987Z"
+   },
+   "2.3.7": {
+    "py3_wheel": {
+     "filename": "werkzeug-2.3.7-py3-none-any.whl",
+     "sha256": "effc12dba7f3bd72e605ce49807bbe692bd729c3bb122a3b91747a6ae77df528",
+     "url": "https://files.pythonhosted.org/packages/9b/59/a7c32e3d8d0e546a206e0552a2c04444544f15c1da4a01df8938d20c6ffc/werkzeug-2.3.7-py3-none-any.whl"
+    },
+    "upload": "2023-08-14T09:30:45.030731Z"
+   },
+   "2.3.8": {
+    "py3_wheel": {
+     "filename": "werkzeug-2.3.8-py3-none-any.whl",
+     "sha256": "bba1f19f8ec89d4d607a3bd62f1904bd2e609472d93cd85e9d4e178f472c3748",
+     "url": "https://files.pythonhosted.org/packages/fd/21/0a674dfe66e9df9072c46269c882e9f901d36d987d8ea50ead033a9c1e01/werkzeug-2.3.8-py3-none-any.whl"
+    },
+    "upload": "2023-11-08T18:37:01.088705Z"
+   },
+   "3.0.0": {
+    "py3_wheel": {
+     "filename": "werkzeug-3.0.0-py3-none-any.whl",
+     "sha256": "cbb2600f7eabe51dbc0502f58be0b3e1b96b893b05695ea2b35b43d4de2d9962",
+     "url": "https://files.pythonhosted.org/packages/b6/a5/54b01f663d60d5334f6c9c87c26274e94617a4fd463d812463626423b10d/werkzeug-3.0.0-py3-none-any.whl"
+    },
+    "upload": "2023-09-30T13:58:46.086870Z"
+   },
+   "3.0.1": {
+    "py3_wheel": {
+     "filename": "werkzeug-3.0.1-py3-none-any.whl",
+     "sha256": "90a285dc0e42ad56b34e696398b8122ee4c681833fb35b8334a095d82c56da10",
+     "url": "https://files.pythonhosted.org/packages/c3/fc/254c3e9b5feb89ff5b9076a23218dafbc99c96ac5941e900b71206e6313b/werkzeug-3.0.1-py3-none-any.whl"
+    },
+    "upload": "2023-10-24T20:57:47.326559Z"
+   },
+   "3.0.2": {
+    "py3_wheel": {
+     "filename": "werkzeug-3.0.2-py3-none-any.whl",
+     "sha256": "3aac3f5da756f93030740bc235d3e09449efcf65f2f55e3602e1d851b8f48795",
+     "url": "https://files.pythonhosted.org/packages/e3/23/c9843d7550092ae7ad380611c238f44afef66f58f76c1dab7dcf313e4339/werkzeug-3.0.2-py3-none-any.whl"
+    },
+    "upload": "2024-04-01T18:57:12.979498Z"
+   },
+   "3.0.3": {
+    "py3_wheel": {
+     "filename": "werkzeug-3.0.3-py3-none-any.whl",
+     "sha256": "fc9645dc43e03e4d630d23143a04a7f947a9a3b5727cd535fdfe155a17cc48c8",
+     "url": "https://files.pythonhosted.org/packages/9d/6e/e792999e816d19d7fcbfa94c730936750036d65656a76a5a688b57a656c4/werkzeug-3.0.3-py3-none-any.whl"
+    },
+    "upload": "2024-05-05T23:10:29.567762Z"
+   },
+   "3.0.4": {
+    "py3_wheel": {
+     "filename": "werkzeug-3.0.4-py3-none-any.whl",
+     "sha256": "02c9eb92b7d6c06f31a782811505d2157837cea66aaede3e217c7c27c039476c",
+     "url": "https://files.pythonhosted.org/packages/4b/84/997bbf7c2bf2dc3f09565c6d0b4959fefe5355c18c4096cfd26d83e0785b/werkzeug-3.0.4-py3-none-any.whl"
+    },
+    "upload": "2024-08-21T19:50:34.534507Z"
+   },
+   "3.0.5": {
+    "py3_wheel": {
+     "filename": "werkzeug-3.0.5-py3-none-any.whl",
+     "sha256": "6e589e0b303561b8b1a61d363ee05b1d7de6ca12f27a3a25269ae6ee93e363fd",
+     "url": "https://files.pythonhosted.org/packages/66/bd/3773fa5a55f78a8ba99b87cdf02029417056c63c6200f1a7ba275013746f/werkzeug-3.0.5-py3-none-any.whl"
+    },
+    "upload": "2024-10-25T00:48:45.806198Z"
+   },
+   "3.0.6": {
+    "py3_wheel": {
+     "filename": "werkzeug-3.0.6-py3-none-any.whl",
+     "sha256": "1bc0c2310d2fbb07b1dd1105eba2f7af72f322e1e455f2f93c993bee8c8a5f17",
+     "url": "https://files.pythonhosted.org/packages/6c/69/05837f91dfe42109203ffa3e488214ff86a6d68b2ed6c167da6cdc42349b/werkzeug-3.0.6-py3-none-any.whl"
+    },
+    "upload": "2024-10-25T18:52:30.129603Z"
+   },
+   "3.1.0": {
+    "py3_wheel": {
+     "filename": "werkzeug-3.1.0-py3-none-any.whl",
+     "sha256": "208a2e31a4a54c8b3d2244f2079ca1d3851629a7a7d546646059c64fb746023a",
+     "url": "https://files.pythonhosted.org/packages/2a/f5/4bda0c186b4503ab7df3eaf64c80bab2a230232e140bd83604d103244c39/werkzeug-3.1.0-py3-none-any.whl"
+    },
+    "upload": "2024-10-31T17:23:11.498253Z"
+   },
+   "3.1.1": {
+    "py3_wheel": {
+     "filename": "werkzeug-3.1.1-py3-none-any.whl",
+     "sha256": "a71124d1ef06008baafa3d266c02f56e1836a5984afd6dd6c9230669d60d9fb5",
+     "url": "https://files.pythonhosted.org/packages/ee/ea/c67e1dee1ba208ed22c06d1d547ae5e293374bfc43e0eb0ef5e262b68561/werkzeug-3.1.1-py3-none-any.whl"
+    },
+    "upload": "2024-11-01T16:40:43.994959Z"
+   },
+   "3.1.2": {
+    "py3_wheel": {
+     "filename": "werkzeug-3.1.2-py3-none-any.whl",
+     "sha256": "4f7d1a5de312c810a8a2c6f0b47e9f6a7cffb7c8322def35e4d4d9841ff85597",
+     "url": "https://files.pythonhosted.org/packages/cb/ff/107697c9d5ca486c4a97e51be036d521ba08a70747c5e9fa1f4729240854/werkzeug-3.1.2-py3-none-any.whl"
+    },
+    "upload": "2024-11-04T17:35:33.615746Z"
+   },
+   "3.1.3": {
+    "py3_wheel": {
+     "filename": "werkzeug-3.1.3-py3-none-any.whl",
+     "sha256": "54b78bf3716d19a65be4fceccc0d1d7b89e608834989dfae50ea87564639213e",
+     "url": "https://files.pythonhosted.org/packages/52/24/ab44c871b0f07f491e5d2ad12c9bd7358e527510618cb1b803a88e986db1/werkzeug-3.1.3-py3-none-any.whl"
+    },
+    "upload": "2024-11-08T15:52:16.132714Z"
+   },
+   "3.1.4": {
+    "py3_wheel": {
+     "filename": "werkzeug-3.1.4-py3-none-any.whl",
+     "sha256": "2ad50fb9ed09cc3af22c54698351027ace879a0b60a3b5edf5730b2f7d876905",
+     "url": "https://files.pythonhosted.org/packages/2f/f9/9e082990c2585c744734f85bec79b5dae5df9c974ffee58fe421652c8e91/werkzeug-3.1.4-py3-none-any.whl"
+    },
+    "upload": "2025-11-29T02:15:21.130779Z"
+   },
+   "3.1.5": {
+    "py3_wheel": {
+     "filename": "werkzeug-3.1.5-py3-none-any.whl",
+     "sha256": "5111e36e91086ece91f93268bb39b4a35c1e6f1feac762c9c822ded0a4e322dc",
+     "url": "https://files.pythonhosted.org/packages/ad/e4/8d97cca767bcc1be76d16fb76951608305561c6e056811587f36cb1316a8/werkzeug-3.1.5-py3-none-any.whl"
+    },
+    "upload": "2026-01-08T17:49:21.859775Z"
+   },
+   "3.1.6": {
+    "py3_wheel": {
+     "filename": "werkzeug-3.1.6-py3-none-any.whl",
+     "sha256": "7ddf3357bb9564e407607f988f683d72038551200c704012bb9a4c523d42f131",
+     "url": "https://files.pythonhosted.org/packages/4d/ec/d58832f89ede95652fd01f4f24236af7d32b70cab2196dfcc2d2fd13c5c2/werkzeug-3.1.6-py3-none-any.whl"
+    },
+    "upload": "2026-02-19T15:17:17.475520Z"
+   },
+   "3.1.7": {
+    "py3_wheel": {
+     "filename": "werkzeug-3.1.7-py3-none-any.whl",
+     "sha256": "4b314d81163a3e1a169b6a0be2a000a0e204e8873c5de6586f453c55688d422f",
+     "url": "https://files.pythonhosted.org/packages/7f/b2/0bba9bbb4596d2d2f285a16c2ab04118f6b957d8441566e1abb892e6a6b2/werkzeug-3.1.7-py3-none-any.whl"
+    },
+    "upload": "2026-03-24T01:08:06.133912Z"
+   },
+   "3.1.8": {
+    "py3_wheel": {
+     "filename": "werkzeug-3.1.8-py3-none-any.whl",
+     "sha256": "63a77fb8892bf28ebc3178683445222aa500e48ebad5ec77b0ad80f8726b1f50",
+     "url": "https://files.pythonhosted.org/packages/93/8c/2e650f2afeb7ee576912636c23ddb621c91ac6a98e66dc8d29c3c69446e1/werkzeug-3.1.8-py3-none-any.whl"
+    },
+    "upload": "2026-04-02T18:49:12.720503Z"
+   },
+   "3.1.9": {
+    "py3_wheel": {
+     "filename": "werkzeug-3.1.9-py3-none-any.whl",
+     "sha256": "6392e50c78460ba618e5b21f08a71f59c99ce99cdc6cf6e3dd7e6ccca8754fab",
+     "url": "https://files.pythonhosted.org/packages/a1/38/df03f564f43cec2684823f3cccae1a652ee7face1cbaa76fb223096e64d7/werkzeug-3.1.9-py3-none-any.whl"
+    },
+    "upload": "2026-09-27T18:33:39.685530Z"
+   }
+  }
+ }
+}

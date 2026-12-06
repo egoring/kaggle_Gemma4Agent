@@ -1,0 +1,21 @@
+# V3 채점 환경: 저장소 -> 휠 폴더. wheels_key는 src/control_grade.py wheels_key()와 같은 값.
+# 하네스 코드는 수정하지 않는다(--wheels-dir + wheels_key별 tmp 캐시 분리 그대로).
+envs:
+  E_rich:
+    wheels_dir: data/raw/wheels_v2          # V2와 같음 (138 whl)
+    wheels_key: 51724b99f11f
+  E_fastapi:
+    # wheels_v2 + inline_snapshot 0.29.0 / asttokens 3.0.0 / executing 2.2.1 (V2 3차 실행과 같은 버전, 141 whl)
+    wheels_dir: data/raw/wheels_v3_fastapi
+    wheels_key: 8bfb2712e8ba
+  E_requests:
+    wheels_dir: data/raw/wheels_v2
+    wheels_key: 51724b99f11f
+  E_httpx:
+    wheels_dir: data/raw/wheels_v2
+    wheels_key: 51724b99f11f
+repo_env:
+  Textualize/rich: E_rich
+  fastapi/fastapi: E_fastapi
+  psf/requests: E_requests
+  encode/httpx: E_httpx
