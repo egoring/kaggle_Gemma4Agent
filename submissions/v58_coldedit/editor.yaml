@@ -1,0 +1,9 @@
+name: editor
+model: gemma-4-31b-it-qat-w4a16-ct
+description: "Applies one concrete source edit. Give it the file path, the exact current code to replace (or the full new file content), and the replacement. It edits and replies with what changed."
+instruction: !include prompts/editor.md
+tools:
+  - read_file
+  - edit_file
+  - write_file
+generate_content_config: !include configs/sampling_edit.yaml

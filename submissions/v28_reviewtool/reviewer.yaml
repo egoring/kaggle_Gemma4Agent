@@ -1,0 +1,12 @@
+name: reviewer
+model: gemma-4-31b-it-qat-w4a16-ct
+description: "Re-checks the current fix against the issue in a fresh context, completes any missing locations, then submits. Call it once when your fix is done; it is the only way to submit."
+instruction: !include prompts/reviewer.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+generate_content_config: !include configs/sampling.yaml
