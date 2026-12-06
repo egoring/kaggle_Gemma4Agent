@@ -1,0 +1,46 @@
+data/
+*.tgz
+*.npz
+*.safetensors
+*.zip
+external_notebooks/
+results/
+.venv/
+kaggle.json
+__pycache__/
+.cache/
+submissions/v8_lora_c1/adapters/
+.venv_h0211/
+
+kernels/replay_argtrace/
+kernels/replay_v18/
+data/lora_dummy/
+submissions/v21_loradummy/adapters/
+kernels/lorabench/
+
+# LoRA v3 TPU outputs: adapters/resume state stay out of git
+outputs/lora_v3_tpu/ckpt_*/
+outputs/lora_v3_tpu/resume/
+outputs/lora_v3_tpu/*.log
+
+# LoRA v5 TPU outputs (card t_c991d176): adapters, resume state, logs stay out of git
+outputs/lora_v5/
+
+# LoRA v6 TPU outputs (card t_7134c333): adapters, resume state, logs stay out of git
+outputs/lora_v6/
+submissions/v77_lora_v6/adapters/
+
+# LoRA v7 TPU outputs (card t_d3916b4f): adapters, resume state, logs stay out of git
+outputs/lora_v7/
+
+# LoRA v7 대비 2 (card t_364ba353): v78 adapter files stay out of git
+submissions/v78_lora_v7/adapters/
+
+# v79_lora_v7_tools30 (card t_9cc044d6): adapter files stay out of git (same as v78)
+submissions/v79_lora_v7_tools30/adapters/
+
+# 공개 트리에 두지 않는 것(대회 데이터·실행 결과·원시 로그)
+data/
+results/
+outputs/
+*.jsonl
