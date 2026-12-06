@@ -1,3 +1,4 @@
+# find_common_prefix는 vLLM 0.19.1(Apache-2.0, https://github.com/vllm-project/vllm)의 vllm/tool_parsers/utils.py에서 복사했다. NOTICE.md 참고.
 """방법 (b): vLLM 0.19.1 gemma4 파서 파일을 수정 없이(vendor/ 원본 그대로) 로드하기 위한 최소 스텁.
 
 스텁 목록(전부 파서 로직 밖의 의존성):
