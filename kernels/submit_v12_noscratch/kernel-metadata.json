@@ -1,0 +1,17 @@
+{
+  "id": "weense/gemma4-agent-submit-v12-noscratch",
+  "title": "gemma4-agent-submit-v12-noscratch",
+  "code_file": "submit_v12_noscratch.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "gemma-4-developer-agent"
+  ],
+  "kernel_sources": [],
+  "model_sources": []
+}
